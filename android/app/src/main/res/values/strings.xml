@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">CineCraze</string>
+    
+    <!-- Main Activity -->
+    <string name="main_title">CineCraze</string>
+    <string name="main_subtitle">Your offline movie and TV experience</string>
+    
+    <!-- Menu Items -->
+    <string name="action_search">Search</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_clear_cache">Clear Cache</string>
+    <string name="action_settings">Settings</string>
+    
+    <!-- Content Types -->
+    <string name="type_movie">Movies</string>
+    <string name="type_series">TV Series</string>
+    <string name="type_live">Live TV</string>
+    
+    <!-- Cache Status -->
+    <string name="cache_status_loading">Loading cache status...</string>
+    <string name="cache_status_updating">Updating cache...</string>
+    <string name="cache_status_no_content">No content cached</string>
+    <string name="cache_status_items_cached">%1$d items cached</string>
+    
+    <!-- Messages -->
+    <string name="message_cache_cleared">Cache cleared</string>
+    <string name="message_no_internet">No internet connection</string>
+    <string name="message_offline">You\'re offline. Showing cached content.</string>
+    <string name="message_pull_to_refresh">Pull to refresh</string>
+    <string name="message_empty_content">No Content Available</string>
+    <string name="message_empty_subtitle">Pull to refresh or check your connection</string>
+    <string name="message_error_title">Something went wrong</string>
+    <string name="message_error_subtitle">Pull to refresh or try again later</string>
+    
+    <!-- Content Details -->
+    <string name="content_rating">★ %1$.1f</string>
+    <string name="content_duration">%1$d min</string>
+    <string name="content_year">%1$d</string>
+    
+    <!-- Badges -->
+    <string name="badge_movie">MOVIE</string>
+    <string name="badge_series">SERIES</string>
+    <string name="badge_live">LIVE</string>
+    <string name="badge_content">CONTENT</string>
+    
+    <!-- Playback -->
+    <string name="play_button">Play</string>
+    <string name="trailer_button">Watch Trailer</string>
+    <string name="servers_title">Available Servers</string>
+    <string name="seasons_title">Seasons</string>
+    <string name="episodes_title">Episodes</string>
+    
+    <!-- Search -->
+    <string name="search_hint">Search movies, series...</string>
+    <string name="search_hint_short">Search...</string>
+    <string name="search_clear">Clear search</string>
+    
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_movies">Movies</string>
+    <string name="filter_series">TV Series</string>
+    <string name="filter_live">Live TV</string>
+    <string name="filter_by_year">By Year</string>
+    <string name="filter_by_rating">By Rating</string>
+    
+    <!-- Cache Management -->
+    <string name="cache_size">Cache Size: %1$.2f MB</string>
+    <string name="last_updated">Last updated: %1$s</string>
+    <string name="auto_update">Auto-update when online</string>
+    <string name="background_sync">Background sync enabled</string>
+    
+    <!-- Error Messages -->
+    <string name="error_network">Network error occurred</string>
+    <string name="error_server">Server error occurred</string>
+    <string name="error_cache">Cache error occurred</string>
+    <string name="error_unknown">An unknown error occurred</string>
+    
+    <!-- Loading States -->
+    <string name="loading_content">Loading content...</string>
+    <string name="loading_cache">Updating cache...</string>
+    <string name="downloading_content">Downloading content...</string>
+    <string name="syncing_data">Syncing data...</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#e50914</color>
+    <color name="primary_dark">#b20710</color>
+    <color name="primary_light">#f44336</color>
+    
+    <!-- Content Type Badge Colors -->
+    <color name="movie_badge">#007bff</color>
+    <color name="series_badge">#28a745</color>
+    <color name="live_badge">#e50914</color>
+    <color name="default_badge">#6c757d</color>
+    
+    <!-- Text Colors -->
+    <color name="content_title">#212529</color>
+    <color name="content_type">#6c757d</color>
+    <color name="rating_text">#ffc107</color>
+    <color name="year_text">#6c757d</color>
+    
+    <!-- Status Colors -->
+    <color name="cache_status_background">#f8f9fa</color>
+    <color name="cache_status_text">#495057</color>
+    <color name="offline_background">#fff3cd</color>
+    <color name="offline_text">#856404</color>
+    <color name="error_background">#f8d7da</color>
+    <color name="error_text">#721c24</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#ffffff</color>
+    <color name="surface">#ffffff</color>
+    <color name="card_background">#ffffff</color>
+    
+    <!-- Divider and Border Colors -->
+    <color name="divider">#e9ecef</color>
+    <color name="border">#dee2e6</color>
+    
+    <!-- Status Bar Colors -->
+    <color name="status_bar">#000000</color>
+    <color name="navigation_bar">#000000</color>
+    
+    <!-- Generic Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#ffffff</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- Loading States -->
+    <color name="loading_overlay">#80000000</color>
+    <color name="progress_background">#e9ecef</color>
+    <color name="progress_tint">#e50914</color>
+</resources>
